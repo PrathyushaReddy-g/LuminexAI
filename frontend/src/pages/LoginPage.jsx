@@ -60,9 +60,9 @@ function LoginPage() {
         matchedUser.email
       );
 
-      alert("Login Successful ✅");
+  alert("Login Successful ✅");
 
-      navigate("/");
+window.location.href = "/";
     } else {
       alert(
         "Incorrect Email or Password"

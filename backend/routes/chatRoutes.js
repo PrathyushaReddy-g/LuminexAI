@@ -84,6 +84,59 @@ router.post("/chat", async (req, res) => {
 
     const lowerMsg = message.toLowerCase().trim();
 
+
+    // ===================================
+// BUSINESS RECOMMENDATIONS
+// ===================================
+
+if (
+  lowerMsg.includes("recommend") ||
+  lowerMsg.includes("recommendation") ||
+  lowerMsg.includes("suggest") ||
+  lowerMsg.includes("improve sales") ||
+  lowerMsg.includes("increase sales") ||
+  lowerMsg.includes("business strategy") ||
+  lowerMsg.includes("business advice") ||
+  lowerMsg.includes("insight")
+) {
+
+  const recommendationResponse =
+    await groq.chat.completions.create({
+      messages: [
+        {
+          role: "system",
+          content: `
+You are Luminex AI.
+
+You are an expert Business Intelligence Consultant.
+
+Provide practical business recommendations,
+strategies and insights.
+
+Give responses in bullet points.
+
+Keep responses concise and professional.
+          `,
+        },
+        {
+          role: "user",
+          content: message,
+        },
+      ],
+
+      model: "llama-3.3-70b-versatile",
+    });
+
+  return res.json({
+    reply:
+      recommendationResponse.choices[0]
+        .message.content,
+
+    chart: false,
+    diagram: false,
+    flowchart: false,
+  });
+}
     // ===================================
     // ER DIAGRAM
     // ===================================

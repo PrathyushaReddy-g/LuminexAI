@@ -4485,5 +4485,999 @@
     "userQuery": "Top products",
     "sqlQuery": "SELECT * FROM products\nLIMIT 5;",
     "status": "SUCCESS"
+  },
+  {
+    "id": 1782653498402,
+    "timestamp": "6/28/2026, 7:01:38 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653498462,
+    "timestamp": "6/28/2026, 7:01:38 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653498472,
+    "timestamp": "6/28/2026, 7:01:38 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653498480,
+    "timestamp": "6/28/2026, 7:01:38 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653498488,
+    "timestamp": "6/28/2026, 7:01:38 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653498495,
+    "timestamp": "6/28/2026, 7:01:38 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653513021,
+    "timestamp": "6/28/2026, 7:01:53 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653513095,
+    "timestamp": "6/28/2026, 7:01:53 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653513108,
+    "timestamp": "6/28/2026, 7:01:53 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653513114,
+    "timestamp": "6/28/2026, 7:01:53 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653513127,
+    "timestamp": "6/28/2026, 7:01:53 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653513134,
+    "timestamp": "6/28/2026, 7:01:53 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653516153,
+    "timestamp": "6/28/2026, 7:01:56 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653516176,
+    "timestamp": "6/28/2026, 7:01:56 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653516181,
+    "timestamp": "6/28/2026, 7:01:56 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653516186,
+    "timestamp": "6/28/2026, 7:01:56 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653516195,
+    "timestamp": "6/28/2026, 7:01:56 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782653516199,
+    "timestamp": "6/28/2026, 7:01:56 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782654988643,
+    "timestamp": "6/28/2026, 7:26:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782654988714,
+    "timestamp": "6/28/2026, 7:26:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782654988726,
+    "timestamp": "6/28/2026, 7:26:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782654988734,
+    "timestamp": "6/28/2026, 7:26:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782654988744,
+    "timestamp": "6/28/2026, 7:26:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782654988750,
+    "timestamp": "6/28/2026, 7:26:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655384028,
+    "timestamp": "6/28/2026, 7:33:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655384082,
+    "timestamp": "6/28/2026, 7:33:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655384093,
+    "timestamp": "6/28/2026, 7:33:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655384121,
+    "timestamp": "6/28/2026, 7:33:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655384139,
+    "timestamp": "6/28/2026, 7:33:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655384184,
+    "timestamp": "6/28/2026, 7:33:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655405284,
+    "timestamp": "6/28/2026, 7:33:25 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655405381,
+    "timestamp": "6/28/2026, 7:33:25 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655405394,
+    "timestamp": "6/28/2026, 7:33:25 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655405406,
+    "timestamp": "6/28/2026, 7:33:25 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655405424,
+    "timestamp": "6/28/2026, 7:33:25 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655405438,
+    "timestamp": "6/28/2026, 7:33:25 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655408160,
+    "timestamp": "6/28/2026, 7:33:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655408193,
+    "timestamp": "6/28/2026, 7:33:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655408200,
+    "timestamp": "6/28/2026, 7:33:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655408207,
+    "timestamp": "6/28/2026, 7:33:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655408214,
+    "timestamp": "6/28/2026, 7:33:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655408223,
+    "timestamp": "6/28/2026, 7:33:28 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655431487,
+    "timestamp": "6/28/2026, 7:33:51 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655431571,
+    "timestamp": "6/28/2026, 7:33:51 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655431587,
+    "timestamp": "6/28/2026, 7:33:51 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655431598,
+    "timestamp": "6/28/2026, 7:33:51 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655431610,
+    "timestamp": "6/28/2026, 7:33:51 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655431627,
+    "timestamp": "6/28/2026, 7:33:51 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655432676,
+    "timestamp": "6/28/2026, 7:33:52 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655432710,
+    "timestamp": "6/28/2026, 7:33:52 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655432755,
+    "timestamp": "6/28/2026, 7:33:52 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655432764,
+    "timestamp": "6/28/2026, 7:33:52 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655432774,
+    "timestamp": "6/28/2026, 7:33:52 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655432786,
+    "timestamp": "6/28/2026, 7:33:52 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655432794,
+    "timestamp": "6/28/2026, 7:33:52 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655432801,
+    "timestamp": "6/28/2026, 7:33:52 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655640888,
+    "timestamp": "6/28/2026, 7:37:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655640963,
+    "timestamp": "6/28/2026, 7:37:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655640975,
+    "timestamp": "6/28/2026, 7:37:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655640983,
+    "timestamp": "6/28/2026, 7:37:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655640995,
+    "timestamp": "6/28/2026, 7:37:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655641002,
+    "timestamp": "6/28/2026, 7:37:21 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655750180,
+    "timestamp": "6/28/2026, 7:39:10 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655750260,
+    "timestamp": "6/28/2026, 7:39:10 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655750270,
+    "timestamp": "6/28/2026, 7:39:10 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655750284,
+    "timestamp": "6/28/2026, 7:39:10 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655750296,
+    "timestamp": "6/28/2026, 7:39:10 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655750308,
+    "timestamp": "6/28/2026, 7:39:10 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655778630,
+    "timestamp": "6/28/2026, 7:39:38 PM",
+    "userQuery": "Show all customers",
+    "sqlQuery": "SELECT * FROM customers;",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655819993,
+    "timestamp": "6/28/2026, 7:40:19 PM",
+    "userQuery": "Monthly sales trend",
+    "sqlQuery": "SELECT \nstrftime('%m', order_date) AS month,\nSUM(total_amount) AS sales\nFROM orders\nGROUP BY month\nORDER BY month;",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655839639,
+    "timestamp": "6/28/2026, 7:40:39 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655839726,
+    "timestamp": "6/28/2026, 7:40:39 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655839739,
+    "timestamp": "6/28/2026, 7:40:39 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655839748,
+    "timestamp": "6/28/2026, 7:40:39 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655839760,
+    "timestamp": "6/28/2026, 7:40:39 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655839767,
+    "timestamp": "6/28/2026, 7:40:39 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655894118,
+    "timestamp": "6/28/2026, 7:41:34 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655894185,
+    "timestamp": "6/28/2026, 7:41:34 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655894198,
+    "timestamp": "6/28/2026, 7:41:34 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655894209,
+    "timestamp": "6/28/2026, 7:41:34 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655894220,
+    "timestamp": "6/28/2026, 7:41:34 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655894231,
+    "timestamp": "6/28/2026, 7:41:34 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655940272,
+    "timestamp": "6/28/2026, 7:42:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655940347,
+    "timestamp": "6/28/2026, 7:42:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655940365,
+    "timestamp": "6/28/2026, 7:42:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655940384,
+    "timestamp": "6/28/2026, 7:42:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655940401,
+    "timestamp": "6/28/2026, 7:42:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782655940422,
+    "timestamp": "6/28/2026, 7:42:20 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656237263,
+    "timestamp": "6/28/2026, 7:47:17 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656237342,
+    "timestamp": "6/28/2026, 7:47:17 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656237355,
+    "timestamp": "6/28/2026, 7:47:17 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656237366,
+    "timestamp": "6/28/2026, 7:47:17 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656237377,
+    "timestamp": "6/28/2026, 7:47:17 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656237384,
+    "timestamp": "6/28/2026, 7:47:17 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656271165,
+    "timestamp": "6/28/2026, 7:47:51 PM",
+    "userQuery": "Show all customers",
+    "sqlQuery": "SELECT * FROM customers;",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656301809,
+    "timestamp": "6/28/2026, 7:48:21 PM",
+    "userQuery": "recommed stratagies to improve sales",
+    "sqlQuery": "SELECT \n  p.category, \n  SUM(oi.quantity) AS total_quantity, \n  SUM(oi.unit_price * oi.quantity) AS total_sales\nFROM \n  order_items oi\nJOIN \n  products p ON oi.product_id = p.id\nGROUP BY \n  p.category\nORDER BY \n  total_sales DESC\nLIMIT 5;",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656403508,
+    "timestamp": "6/28/2026, 7:50:03 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656403578,
+    "timestamp": "6/28/2026, 7:50:03 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656403594,
+    "timestamp": "6/28/2026, 7:50:03 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656403600,
+    "timestamp": "6/28/2026, 7:50:03 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656403612,
+    "timestamp": "6/28/2026, 7:50:03 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656403619,
+    "timestamp": "6/28/2026, 7:50:03 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656454854,
+    "timestamp": "6/28/2026, 7:50:54 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656454928,
+    "timestamp": "6/28/2026, 7:50:54 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656454944,
+    "timestamp": "6/28/2026, 7:50:54 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656454952,
+    "timestamp": "6/28/2026, 7:50:54 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656454966,
+    "timestamp": "6/28/2026, 7:50:54 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656454974,
+    "timestamp": "6/28/2026, 7:50:54 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656476314,
+    "timestamp": "6/28/2026, 7:51:16 PM",
+    "userQuery": "give me recommendations to improve sales",
+    "sqlQuery": "SELECT \n  p.name, \n  SUM(oi.quantity) AS total_quantity_sold, \n  SUM(oi.unit_price * oi.quantity) AS total_revenue\nFROM \n  order_items oi\nJOIN \n  products p ON oi.product_id = p.id\nGROUP BY \n  p.name\nORDER BY \n  total_revenue DESC\nLIMIT 5;",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656831212,
+    "timestamp": "6/28/2026, 7:57:11 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656831236,
+    "timestamp": "6/28/2026, 7:57:11 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656831243,
+    "timestamp": "6/28/2026, 7:57:11 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656831249,
+    "timestamp": "6/28/2026, 7:57:11 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656831256,
+    "timestamp": "6/28/2026, 7:57:11 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782656831262,
+    "timestamp": "6/28/2026, 7:57:11 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782657286595,
+    "timestamp": "6/28/2026, 8:04:46 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782657286670,
+    "timestamp": "6/28/2026, 8:04:46 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782657286685,
+    "timestamp": "6/28/2026, 8:04:46 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782657286694,
+    "timestamp": "6/28/2026, 8:04:46 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782657286711,
+    "timestamp": "6/28/2026, 8:04:46 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782657286721,
+    "timestamp": "6/28/2026, 8:04:46 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782657294270,
+    "timestamp": "6/28/2026, 8:04:54 PM",
+    "userQuery": "Monthly sales trend",
+    "sqlQuery": "SELECT \nstrftime('%m', order_date) AS month,\nSUM(total_amount) AS sales\nFROM orders\nGROUP BY month\nORDER BY month;",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658127192,
+    "timestamp": "6/28/2026, 8:18:47 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658127265,
+    "timestamp": "6/28/2026, 8:18:47 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658127280,
+    "timestamp": "6/28/2026, 8:18:47 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658127288,
+    "timestamp": "6/28/2026, 8:18:47 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658127304,
+    "timestamp": "6/28/2026, 8:18:47 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658127314,
+    "timestamp": "6/28/2026, 8:18:47 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658356825,
+    "timestamp": "6/28/2026, 8:22:36 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658356895,
+    "timestamp": "6/28/2026, 8:22:36 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658356908,
+    "timestamp": "6/28/2026, 8:22:36 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658356919,
+    "timestamp": "6/28/2026, 8:22:36 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658356937,
+    "timestamp": "6/28/2026, 8:22:36 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658356948,
+    "timestamp": "6/28/2026, 8:22:36 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658396409,
+    "timestamp": "6/28/2026, 8:23:16 PM",
+    "userQuery": "Show all customers",
+    "sqlQuery": "SELECT * FROM customers;",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658437982,
+    "timestamp": "6/28/2026, 8:23:57 PM",
+    "userQuery": "Monthly sales trend",
+    "sqlQuery": "SELECT \nstrftime('%m', order_date) AS month,\nSUM(total_amount) AS sales\nFROM orders\nGROUP BY month\nORDER BY month;",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658564841,
+    "timestamp": "6/28/2026, 8:26:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658564900,
+    "timestamp": "6/28/2026, 8:26:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM customers",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658564913,
+    "timestamp": "6/28/2026, 8:26:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658564922,
+    "timestamp": "6/28/2026, 8:26:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM products",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658564935,
+    "timestamp": "6/28/2026, 8:26:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
+  },
+  {
+    "id": 1782658564946,
+    "timestamp": "6/28/2026, 8:26:04 PM",
+    "userQuery": "Dashboard Query",
+    "sqlQuery": "SELECT COUNT(*) AS count FROM orders",
+    "status": "SUCCESS"
   }
 ]

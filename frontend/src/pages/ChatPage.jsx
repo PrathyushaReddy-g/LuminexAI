@@ -14,7 +14,9 @@ import SpeechRecognition, {
 
 function ChatPage() {
 const [message, setMessage] = useState("");
-const [messages, setMessages] = useState([]);
+const [messages, setMessages] = useState(() => {
+  return JSON.parse(localStorage.getItem("chatMessages")) || [];
+});
 const [isVoiceInput, setIsVoiceInput] = useState(false);
 
 const [searchText, setSearchText] = useState("");
