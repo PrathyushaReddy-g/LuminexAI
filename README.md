@@ -291,6 +291,12 @@ LuminexAI empowers organizations to:
 * Unlock actionable insights instantly.
 
 ---
+## 🎥 Project Demo
+
+🎬 **Watch the complete project demonstration here:**
+
+🔗 [Watch Demo Video](https://drive.google.com/drive/folders/1MgyHBpfSd3QHpVX2Ybupq2U_KW6F1P7q)
+
 
 # 👥 Team Members
 
